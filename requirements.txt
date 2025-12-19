@@ -1,0 +1,25 @@
+# ---------- FastAPI Backend ----------
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# ---------- CORS & Env ----------
+python-dotenv
+
+# ---------- LangChain / Agent ----------
+langchain-core
+langchain-groq
+langgraph
+
+# ---------- Google Maps ----------
+googlemaps
+
+# ---------- Twilio ----------
+twilio
+
+# ---------- Ollama ----------
+ollama
+
+# ---------- HTTP / Utils ----------
+requests
