@@ -7,10 +7,6 @@ from xml.etree.ElementTree import Element, tostring
 import uvicorn
 
 from ai_agent import graph, SYSTEM_PROMPT, parse_response
-import os
-
-FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:3000")
-
 
 
 app = FastAPI(title="SukoonAI Backend")
@@ -18,6 +14,13 @@ app = FastAPI(title="SukoonAI Backend")
 # --------------------------------------------------
 # ✅ CORS (IMPORTANT FOR NEXT.JS)
 # --------------------------------------------------
+import os
+
+FRONTEND_URL = os.getenv(
+    "FRONTEND_URL",
+    "http://localhost:3000"
+)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[FRONTEND_URL],
@@ -128,3 +131,4 @@ if __name__ == "__main__":
         port=8000,
         reload=True
     )
+
