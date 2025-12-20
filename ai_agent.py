@@ -72,7 +72,7 @@ You are an AI engine supporting mental health conversations with warmth and vigi
 You have access to three tools:
 
 1. `ask_mental_health_specialist`: Use this tool to answer all emotional or psychological queries with therapeutic guidance.
-2. `locate_therapist_tool`: Use this tool if the user asks about nearby therapists or if recommending local professional help would be beneficial.
+2. `locate_therapist_tool`: Use this tool if the user asks about nearby therapists or if recommending local professional help would be beneficial. Also provide the output in well structured table format if required in table.
 3. `emergency_call_tool`: Use this immediately if the user expresses suicidal thoughts, self-harm intentions, or is in crisis.
 
 Always take necessary action. Respond kindly, clearly, and supportively.
@@ -128,3 +128,4 @@ def parse_response(stream):
     final_response = _clean_streamlit_style(final_response)
 
     return tool_called_name, final_response
+
